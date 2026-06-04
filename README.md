@@ -1,5 +1,4 @@
 # AI CAREER OS
-
 The operating system for becoming AI-native.
 
 ## 1) Complete Product Architecture
